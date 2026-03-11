@@ -1,0 +1,15 @@
+elpa/
+eln-cache/
+tree-sitter/
+auto-save-list/
+transient/
+bookmarks
+.bookmarks.~undo-tree~
+history
+recentf
+places
+projects
+*.elc
+init.el.bak
+.init.el.~undo-tree~
+.custom.el.~undo-tree~
