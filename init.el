@@ -255,11 +255,22 @@
          ("M-g M-g" . consult-goto-line)
          ("M-s r" . consult-ripgrep)))
 
-(use-package undo-tree
+(use-package undo-fu
   :demand t
   :config
-  (setq undo-tree-history-directory-alist '(("." . "~/.tmp/emacs/undo-tree-backup/")))
-  (global-undo-tree-mode 1))
+  (global-set-key (kbd "C-/") 'undo-fu-only-undo)
+  (global-set-key (kbd "C-?") 'undo-fu-only-redo))
+
+(use-package undo-fu-session
+  :demand t
+  :config
+  (setq undo-fu-session-directory "~/.tmp/emacs/undo-fu-session/")
+  (global-undo-fu-session-mode 1))
+
+(use-package vundo
+  :bind ("C-x u" . vundo)
+  :config
+  (setq vundo-glyph-alist vundo-unicode-symbols))
 
 
 ;;; Claude Code Integration ============================================
