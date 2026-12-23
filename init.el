@@ -62,8 +62,7 @@
     (tool-bar-mode -1)
     (scroll-bar-mode -1))
   (setq inhibit-startup-screen t
-        use-short-answers t
-        confirm-kill-emacs 'y-or-n-p)
+        use-short-answers t)
   (column-number-mode 1)
   (context-menu-mode 1))
 
@@ -150,7 +149,7 @@
 (use-package dired
   :ensure nil
   :config
-  (setq dired-listing-switches "-alh"
+  (setq dired-listing-switches "-alht"
         dired-dwim-target t))
 
 
